@@ -185,6 +185,7 @@ Software static check tools
 * [sonar](http://www.sonarqube.org)  SonarQube is an open platform to manage code quality  
 * [findbugs](http://findbugs.sourceforge.net)  Find Bugs in Java Programs   
 * [checkstyle](http://checkstyle.sourceforge.net)  Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard  
+* [Soloknuckle](https://github.com/z99wE/soloknuckle) Zero-config production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, a11y) before code ships  
 
 ## Dynamic Check
 Software dynamic check tools  
