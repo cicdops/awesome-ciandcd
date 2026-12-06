@@ -250,6 +250,7 @@ Provision tools
 Secure tools
 * [Deepfence Enterprise](https://deepfence.io) - Full life cycle Cloud Native Workload Protection platform for kubernetes, virtual machines and serverless.
 * [Deepfence Threat Mapper](https://github.com/deepfence/ThreatMapper) - Powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless.
+* [ShipBastion Launch Audit](https://github.com/zColdWater/shipbastion-action) - Zero-dependency Node 20 GitHub Action for pre-launch Security (JS secrets, SourceMaps, Supabase RLS, CSP), Email DNS (SPF/DKIM/DMARC), and AI Search (/llms.txt) CI audits.
 * [whitesource](https://www.whitesourcesoftware.com/) The simplest way to secure and manage open source components in your software.  
 
 ## Web Server
