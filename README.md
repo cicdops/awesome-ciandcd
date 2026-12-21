@@ -245,6 +245,7 @@ Provision tools
 * [Chef](https://www.chef.io/chef/)  Fast, scalable and flexible software for data center automation  
 * [SaltStack](http://saltstack.com/community/) Radically simple configuration-management, application deployment, task-execution, and multi-node orchestration engine  
 * [terraform](https://www.terraform.io) Use Infrastructure as Code to provision and manage any cloud, infrastructure, or service  
+* [oxid](https://github.com/ops0-ai/oxid) Runs Terraform and OpenTofu configurations with per-resource state and locks in SQLite or PostgreSQL
 
 ## secure tools
 Secure tools
