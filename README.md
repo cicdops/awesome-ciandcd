@@ -159,6 +159,7 @@ Code review tools
 * [Codebrag](http://www.codebrag.com/)  Codebrag is a simple code review tool that makes the process work for your team.  
 * [Upsource](https://www.jetbrains.com/upsource/) Polyglot Code Review Tool, featuring code insight for PHP, JavaScript and Kotlin, GitHub integration, automated workflows, integration with CI servers
 * [Ebert](https://ebertapp.io) Ebert does continuous static analysis of your GitHub repositories and delivers it straight to your Pull Requests, helping your team to focus on what's important and deliver better software.
+* [AdaptOrch PR Guard](https://github.com/dmae97/adaptorch-action)  Local GitHub Action for pull request diff sizing, module dependency review waves, CI workflow hazard checks, secret scanning, and SARIF 2.1.0 output.  
 
 ## Build
 Build tools  
