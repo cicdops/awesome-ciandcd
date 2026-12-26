@@ -251,6 +251,7 @@ Secure tools
 * [Deepfence Enterprise](https://deepfence.io) - Full life cycle Cloud Native Workload Protection platform for kubernetes, virtual machines and serverless.
 * [Deepfence Threat Mapper](https://github.com/deepfence/ThreatMapper) - Powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless.
 * [whitesource](https://www.whitesourcesoftware.com/) The simplest way to secure and manage open source components in your software.  
+* [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD gate for PR secret scanning, GDPR PII checks, and EU DORA/NIS2/ISO 27001 rules with zero external data egress.
 
 ## Web Server
 Common used web server  
