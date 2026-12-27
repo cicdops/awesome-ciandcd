@@ -209,6 +209,7 @@ Software testing framework and tools
 * [Monkey Test It](https://monkeytest.it) Free automated website tester with CURLable API
 * [Assertible](https://assertible.com) Continuous post deployment testing for GitHub
 * [Macaca](https://github.com/alibaba/macaca) Automation test solution for native, hybrid, mobile web and web application on mobile and desktop platforms
+* [Chunk Fold](https://github.com/Balanov/chunk-fold) Groups repeated test failures from Jest, Vitest, pytest and JUnit reports and keeps every original log line restorable
 
 ## Package
 The tools for software package and installation  
