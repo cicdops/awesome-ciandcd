@@ -1,5 +1,6 @@
 # ciandcd [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, and CI release validation (MIT).
 **Continuous Integration and Continuous Delivery**
 
 Written by [theaiera.cn](http://www.theaiera.cn)  
