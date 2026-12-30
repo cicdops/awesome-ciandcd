@@ -316,3 +316,5 @@ my email is: itech001@126.com.
   
 
 
+
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly; GitHub Action available. 0.8 MB static binary, no daemon (MIT).
