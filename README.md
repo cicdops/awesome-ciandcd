@@ -79,6 +79,7 @@ and developer-friendly build server out of the box
 * [Luigi](https://github.com/spotify/luigi) Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization etc. It also comes with Hadoop support built in.  
 * [Kraken CI](https://kraken.ci) Kraken CI is a modern CI/CD, open-source, on-premise system that is highly scalable and focused on testing.  
 
+* [BloodSugar](https://github.com/z99wE/BloodSugar)  Release automation for Blood programs (GitHub Action + CLI): one git tag cross-builds macOS/Linux/Windows and publishes to GitHub releases, npm, Homebrew and Scoop with embedded checksums.
 ## Online Build System
 Online build release system  
 * [appcircle.io](https://appcircle.io) — Automated mobile CI/CD/CT for iOS and Android with online device emulators.
